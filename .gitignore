@@ -1,0 +1,33 @@
+# === PYTHON ===
+# Ignore Python cache and virtual environments
+backend/_pycache_/
+backend/venv/
+
+# Ignore compiled files
+*.py[cod]
+*.pyo
+*.pyd
+
+# === NODE / FRONTEND ===
+# Ignore node_modules in both frontend and backend
+**/node_modules/
+
+# Ignore frontend build output
+dist/
+build/
+
+# === ENVIRONMENT FILES ===
+.env
+.env.*
+
+# === SYSTEM / IDE FILES ===
+.vscode/
+.DS_Store
+Thumbs.db
+
+# === LOGS / TEMP ===
+*.log
+*.tmp
+
+# === NOTE ===
+# The Raspberry folder is INCLUDED, so do not ignore it.
