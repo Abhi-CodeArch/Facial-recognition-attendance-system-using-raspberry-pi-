@@ -7,7 +7,7 @@ import { getAuth, signInWithEmailAndPassword, sendPasswordResetEmail, confirmPas
 // Your web app's Firebase configuration
 // Replace these values with your actual Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyAvQ32ErM4s5yhTn27Q0h0ONtcY8R4czAM",
+  apiKey: "Generate M",
   authDomain: "face-498db.firebaseapp.com",
   projectId: "face-498db",
   storageBucket: "face-498db.firebasestorage.app",
